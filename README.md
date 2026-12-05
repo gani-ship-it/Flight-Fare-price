@@ -70,7 +70,7 @@ This project uses regression models because the goal is to predict a continuous 
 
 The Streamlit application allows users to enter flight details and get an estimated ticket price.
 
-![App Screenshot](image/app_screenshot.png)
+![App Screenshot](image/app_screenshot.jpeg)
 
 ## How to Run
 
