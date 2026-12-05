@@ -81,12 +81,12 @@ python -m streamlit run app.py
 
 ## Files
 
-- `flight_fare_analysis.ipynb` – Complete project code, including data exploration, preprocessing, visualizations and model training.
-- `app.py` – Streamlit application for flight price prediction.
-- `flight_model.pkl` – Saved machine learning model.
-- `preprocessor.pkl` – Saved preprocessing object (if used).
+- `Flight Fare Price v2.ipynb` – Complete project code, including data exploration, preprocessing, visualizations and model training.
+- `app1.py` – Streamlit application for flight price prediction.
+- `flight_fare.pkl & model_columns.pkl` – Saved machine learning model.
 - `data/` – Dataset or dataset link.
-- `images/` – Project charts and application screenshots.
+- `app_create_2.ipynb` – app creation.
+- `image/` – Project charts and application screenshots.
 - `requirements.txt` – Required Python libraries.
 
 ## Tools
